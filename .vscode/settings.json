@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "C:/Users/Mayukh/Downloads/apache-tomcat-11.0.29/lib/servlet-api.jar"
+    ],
+    "java.project.sourcePaths": [
+        "Practice_Problems/src/main/java"
+    ]
+}
